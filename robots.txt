@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: http://ariastarmodels.ir/sitemap.xml
+Sitemap: https://ariastarmodels.ir/sitemap.xml
